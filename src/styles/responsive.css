@@ -1,0 +1,83 @@
+@media (max-width: 860px) {
+  .nav-inner { padding: 0 20px; }
+  .nav-links { gap: 1px; }
+  .nav-links a { padding: 8px 7px; font-size: 9px; }
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+  .growth-grid { grid-template-columns: repeat(2, 1fr); }
+  .capacity-panel { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  html { scroll-padding-top: 60px; }
+  .nav-inner { min-height: 52px; padding: 0 16px; }
+  .brand-name { font-size: 14px; }
+  .nav-links {
+    position: absolute;
+    top: 52px;
+    left: 0;
+    right: 0;
+    display: none;
+    padding: 8px 16px 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    background: var(--forest);
+  }
+  .nav-links.is-open { display: flex; }
+  .nav-links a { padding: 11px 9px; font-size: 11px; }
+  .menu-toggle { display: block; }
+  .proposal-intro { padding: 38px 19px 24px; }
+  .hero-section { min-height: min(720px, calc(100svh - 52px)); }
+  .hero-inner { width: calc(100% - 36px); padding: 95px 0 92px; }
+  .hero-location { font-size: 8px; letter-spacing: .15em; line-height: 1.7; }
+  .hero-emblem { margin-top: 25px; }
+  .hero-section h1 { font-size: clamp(48px, 13vw, 76px); }
+  .hero-tagline { margin: 12px 0; font-size: clamp(20px, 6vw, 28px); }
+  .hero-description { max-width: 440px; font-size: 14px; }
+  .hero-note { display: none; }
+  .hero-bottom-line { right: 16px; left: 16px; bottom: 12px; font-size: 6px; letter-spacing: .1em; }
+  .hero-bottom-line span:nth-child(2) { display: none; }
+  .proposal-intro h1 { font-size: clamp(35px, 10vw, 48px); }
+  .proposal-lead { font-size: 14px; }
+  .proposal-section { padding: 25px 19px 34px; }
+  .concept-highlights,
+  .vision-mission-grid,
+  .values-grid,
+  .guest-grid,
+  .menu-category-grid,
+  .service-style-grid,
+  .team-grid,
+  .financial-cards,
+  .cost-tables,
+  .finance-bottom-grid { grid-template-columns: 1fr; }
+  .concept-highlights article { min-height: auto; }
+  .values-grid { gap: 7px; }
+  .info-card { min-height: auto; }
+  .journey-grid { grid-template-columns: repeat(2, 1fr); }
+  .journey-grid article { min-height: 115px; }
+  .capacity-panel { padding: 15px; }
+  .capacity-list { gap: 5px; }
+  .capacity-list div { min-height: 68px; }
+  .capacity-list strong { font-size: 24px; }
+  .menu-category { min-height: auto; }
+  .growth-grid { grid-template-columns: repeat(2, 1fr); }
+  .growth-card { min-height: 120px; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-mini-card p { min-height: 0; }
+  .team-responsibilities { grid-template-columns: 1fr; }
+  .financial-stat { min-height: 0; }
+  .cost-row { font-size: 9px; }
+  .closing-section { width: calc(100% - 24px); min-height: 275px; margin-bottom: 20px; padding: 8px; border-radius: 12px; }
+  .closing-content { padding: 30px 12px 24px; }
+  .closing-content h2 { font-size: 32px; }
+  .closing-content > p:not(.closing-kicker) { font-size: 14px; }
+  .back-to-top { right: 12px; bottom: 12px; width: 36px; height: 36px; }
+}
+
+@media (max-width: 390px) {
+  .journey-grid,
+  .growth-grid,
+  .team-grid { grid-template-columns: 1fr; }
+  .team-card { padding: 12px; }
+}

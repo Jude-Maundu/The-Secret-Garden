@@ -1,8 +1,10 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the restaurant proposal', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /More than a place to eat/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Meet the management team/i })).toBeInTheDocument();
+  expect(screen.getByText(/KSh 1.2M/)).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Thank You/i })).toBeInTheDocument();
 });

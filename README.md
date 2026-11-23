@@ -1,4 +1,21 @@
-# Getting Started with Create React App
+# The Secret Garden
+
+A responsive, scroll-based restaurant business proposal website built with React and Create React App (no Vite).
+
+## Run locally
+
+```bash
+npm install
+npm start
+```
+
+The site is available at `http://localhost:3000`.
+
+## Production build
+
+```bash
+npm run build
+```
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 

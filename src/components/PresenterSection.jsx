@@ -7,11 +7,8 @@ export default function PresenterSection({
   totalSections = "05",
   department,
   presenter,
-  presentationTime,
   children,
 }) {
-  const timeLabel = presentationTime || presenter.presentationTime;
-
   const jumpTo = (event, targetId) => {
     event.preventDefault();
     window.history.replaceState(null, "", `#${targetId}`);
@@ -44,10 +41,6 @@ export default function PresenterSection({
             />
           </motion.div>
 
-          <p className="presenter-profile-kicker">
-            <span className="presenter-live-dot" aria-hidden="true" />
-            SECTION {number} / {totalSections}
-          </p>
           <h2>{presenter.name}</h2>
           <p className="presenter-profile-role">{presenter.role}</p>
 
@@ -84,8 +77,6 @@ export default function PresenterSection({
               </ul>
             </div>
           )}
-
-          {timeLabel && <p className="presenter-time">{timeLabel} PRESENTATION</p>}
         </motion.aside>
 
         <div className="presenter-content">

@@ -1,16 +1,10 @@
 import { motion } from "framer-motion";
-import { ArrowDown, Sprout } from "lucide-react";
+import { Sprout } from "lucide-react";
 import PresenterAvatar from "../components/PresenterAvatar";
 import { team } from "../data/teamData";
 
 export default function Hero() {
   const vanessa = team[0];
-
-  const exploreProposal = (event) => {
-    event.preventDefault();
-    window.history.replaceState(null, "", "#general-management");
-    document.querySelector("#general-management")?.scrollIntoView({ behavior: "smooth" });
-  };
 
   return (
     <section className="hero-section" id="top" aria-labelledby="hero-title">
@@ -74,26 +68,6 @@ export default function Hero() {
           hospitality come together to create memorable dining experiences built
           around fresh ingredients, outdoor dining and interactive cooking.
         </motion.p>
-
-        <motion.a
-          className="hero-cta"
-          href="#general-management"
-          onClick={exploreProposal}
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.85 }}
-          whileHover={{ y: -3, backgroundColor: "rgba(255,255,255,.16)" }}
-          whileTap={{ scale: 0.98 }}
-        >
-          Begin Presentation{" "}
-          <motion.span
-            style={{ display: "inline-flex" }}
-            animate={{ y: [0, 4, 0] }}
-            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <ArrowDown size={16} />
-          </motion.span>
-        </motion.a>
 
         <motion.div
           className="hero-presenter"

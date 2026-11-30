@@ -43,27 +43,36 @@ export default function Experience() {
 
         <ScrollReveal className="capacity-panel">
           <div id="operations" className="capacity-copy">
-            <p className="section-eyebrow">A garden with room to breathe</p>
-            <h2>120 places to gather.</h2>
+            <p className="section-eyebrow">Four distinct seating zones</p>
+            <h2>200 places to gather.</h2>
             <p>
-              The private garden is planned for intimate celebrations and
-              meetings, with an open lawn available for larger events.
+              Thoughtfully zoned for every occasion: an elegant indoor dining
+              room, a lantern-lit main outdoor garden, a cosy family seating
+              lounge and a dedicated hall for corporate and private events.
             </p>
             <p className="hours-note"><strong>Open daily</strong> · Proposed hours: 5:00 a.m. – 10:00 p.m.</p>
           </div>
-          <div className="capacity-list">
-            {capacity.map(([number, label], index) => (
-              <motion.div
-                key={label}
-                initial={{ opacity: 0, scale: 0.94 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
-                whileHover={{ y: -3 }}
-              >
-                <strong>{number}</strong><span>{label}</span>
-              </motion.div>
-            ))}
+          <div className="capacity-media-wrap">
+            <div className="capacity-image-card">
+              <img
+                src="/images/restaurant/sitting%20area.jpeg"
+                alt="The Secret Garden seating zones: Indoor Dining Area (40 seats), Main Outdoor Garden (60 seats), Family Seating Area (30 seats), and Corporate / Private Events (70 seats)"
+              />
+            </div>
+            <div className="capacity-list">
+              {capacity.map(([number, label], index) => (
+                <motion.div
+                  key={label}
+                  initial={{ opacity: 0, scale: 0.94 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+                  whileHover={{ y: -3 }}
+                >
+                  <strong>{number}</strong><span>{label}</span>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </ScrollReveal>
         <div className="operations-details">

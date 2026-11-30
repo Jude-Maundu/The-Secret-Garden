@@ -95,7 +95,7 @@
   .journey-grid { grid-template-columns: repeat(2, 1fr); }
   .journey-grid article { min-height: 115px; }
   .capacity-panel { padding: 15px; }
-  .capacity-list { gap: 5px; }
+  .capacity-list { grid-template-columns: repeat(2, 1fr); gap: 6px; }
   .capacity-list div { min-height: 68px; }
   .capacity-list strong { font-size: 24px; }
   .operations-details { grid-template-columns: 1fr; }
@@ -107,12 +107,10 @@
   .team-card-trigger { padding: 10px; }
   .financial-stat { min-height: 0; }
   .cost-row { font-size: 11px; }
-  .presentation-handover { grid-template-columns: 1fr; }
+  .site-footer { padding: 14px; }
+  .site-footer-card { padding: 28px 20px 22px; border-radius: 14px; }
+  .site-footer-columns { grid-template-columns: 1fr; gap: 20px; }
   .guest-feedback-band { align-items: flex-start; flex-direction: column; gap: 5px; }
-  .closing-section { width: calc(100% - 24px); min-height: 275px; margin-bottom: 20px; padding: 8px; border-radius: 12px; }
-  .closing-content { padding: 30px 12px 24px; }
-  .closing-content h2 { font-size: 32px; }
-  .closing-content > p:not(.closing-kicker) { font-size: 14px; }
   .back-to-top { right: 12px; bottom: 12px; width: 36px; height: 36px; }
 }
 

@@ -48,7 +48,7 @@ export const team = [
     highlights: [
       "Young adults, families & corporate guests",
       "4-step guest journey",
-      "120-seat indoor & garden layout",
+      "200-seat four-zone layout",
     ],
     summary:
       "Coordinates daily floor operations, reservations, table readiness and attentive guest service.",

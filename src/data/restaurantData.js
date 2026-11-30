@@ -92,9 +92,10 @@ export const targetGuests = [
 ];
 
 export const capacity = [
-  ["50", "Indoor seats"],
-  ["50", "Main garden seats"],
-  ["20", "Private garden seats"],
+  ["40", "Indoor Dining Area"],
+  ["60", "Main Outdoor Garden"],
+  ["30", "Family Seating Area"],
+  ["70", "Corporate / Private Events"],
 ];
 
 export const guestJourney = [

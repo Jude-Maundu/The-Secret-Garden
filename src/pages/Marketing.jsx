@@ -34,10 +34,6 @@ export default function Marketing() {
               </motion.article>
             ))}
           </div>
-          <ScrollReveal className="proposal-note" delay={0.05}>
-            <strong>Planning note</strong>
-            <p>The proposal identifies a KSh 50,000 estimated launch marketing budget; actual activity should be prioritised and measured.</p>
-          </ScrollReveal>
           <ScrollReveal className="guest-feedback-band" delay={0.08}>
             <span>GUEST EXPERIENCE</span>
             <p>Welcome every guest, handle concerns professionally, gather feedback and use it to shape memorable reasons to return.</p>

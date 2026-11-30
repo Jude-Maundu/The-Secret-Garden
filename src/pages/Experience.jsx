@@ -26,16 +26,23 @@ export default function Experience() {
           <p className="section-eyebrow">The guest journey</p>
           <h2>From first welcome to lasting memory.</h2>
         </div>
-        <ScrollReveal className="journey-grid">
-          {guestJourney.map(([num, title, text]) => (
-            <article key={title}>
+        <div className="journey-grid">
+          {guestJourney.map(([num, title, text], index) => (
+            <motion.article
+              key={title}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.45, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              whileHover={{ y: -3 }}
+            >
               <span>{num}</span><h3>{title}</h3><p>{text}</p>
-            </article>
+            </motion.article>
           ))}
-        </ScrollReveal>
+        </div>
 
-        <div className="capacity-panel" id="operations">
-          <div className="capacity-copy">
+        <ScrollReveal className="capacity-panel">
+          <div id="operations" className="capacity-copy">
             <p className="section-eyebrow">A garden with room to breathe</p>
             <h2>120 places to gather.</h2>
             <p>
@@ -45,12 +52,51 @@ export default function Experience() {
             <p className="hours-note"><strong>Open daily</strong> · Proposed hours: 5:00 a.m. – 10:00 p.m.</p>
           </div>
           <div className="capacity-list">
-            {capacity.map(([number, label]) => (
-              <motion.div key={label} whileHover={{ y: -3 }}>
+            {capacity.map(([number, label], index) => (
+              <motion.div
+                key={label}
+                initial={{ opacity: 0, scale: 0.94 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+                whileHover={{ y: -3 }}
+              >
                 <strong>{number}</strong><span>{label}</span>
               </motion.div>
             ))}
           </div>
+        </ScrollReveal>
+        <div className="operations-details">
+          {[
+            [
+              "Daily service rhythm",
+              "Open every day",
+              "Proposed operating hours are 5:00 a.m. to 10:00 p.m., covering breakfast through dinner and special event service.",
+            ],
+            [
+              "Team communication",
+              "One coordinated team",
+              "Daily briefings, weekly management meetings and monthly performance reviews support consistent service and clear decisions.",
+            ],
+            [
+              "Guest care",
+              "Listen and improve",
+              "Reservations, seating, table readiness and guest feedback are coordinated between the service and kitchen teams.",
+            ],
+          ].map(([eyebrow, title, copy], index) => (
+            <motion.article
+              key={title}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.45, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              whileHover={{ y: -3 }}
+            >
+              <p className="section-eyebrow">{eyebrow}</p>
+              <h3>{title}</h3>
+              <p>{copy}</p>
+            </motion.article>
+          ))}
         </div>
       </div>
     </section>

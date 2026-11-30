@@ -20,7 +20,7 @@ export default function Navbar({ onNavigate }) {
   return (
     <header className="site-header">
       <div className="nav-inner">
-        <button className="brand brand-button" onClick={() => onNavigate("concept")} aria-label="Back to beginning">
+        <button className="brand brand-button" type="button" onClick={() => onNavigate("top")} aria-label="Back to beginning">
           <span className="brand-name">THE SECRET GARDEN</span>
           <span className="brand-tagline">DINING &amp; EXPERIENCES</span>
         </button>

@@ -1,34 +1,88 @@
 export const navigation = [
-  { label: "Home", id: "concept" },
-  { label: "Experience", id: "experience" },
-  { label: "Menu & service", id: "menu" },
-  { label: "Our team", id: "team" },
-  { label: "Financials", id: "finance" },
-  { label: "Growth", id: "marketing" },
+  { label: "Welcome", id: "top" },
+  { label: "General Manager", id: "general-management" },
+  { label: "Restaurant Ops", id: "restaurant-operations" },
+  { label: "Culinary", id: "culinary-presentation" },
+  { label: "Finance", id: "finance-presentation" },
+  { label: "Marketing", id: "marketing-presentation" },
 ];
 
 export const conceptHighlights = [
   {
-    title: "Garden-to-table dining",
-    text: "Fresh, locally sourced ingredients prepared with care and served in a calming garden setting.",
+    title: "Garden Dining",
+    text: "A relaxing outdoor dining environment.",
   },
   {
-    title: "Food, nature & events",
-    text: "Live outdoor cooking, themed dinners, food competitions and tailored private functions.",
+    title: "Farm-to-Table",
+    text: "Fresh, locally sourced ingredients.",
   },
   {
-    title: "A place for connection",
-    text: "Thoughtful spaces for families, young adults, corporate guests and the Karen community.",
+    title: "Interactive Cooking",
+    text: "Live outdoor cooking experiences.",
+  },
+  {
+    title: "Events & Functions",
+    text: "Themed events, food competitions and private functions.",
+  },
+];
+
+export const businessOfferings = [
+  {
+    title: "Restaurant Dining",
+    subtitle: "Garden-inspired hospitality",
+    text: "Quality meals served in a comfortable and attractive garden-inspired environment.",
+  },
+  {
+    title: "Farm-to-Table Experience",
+    subtitle: "Fresh local sourcing",
+    text: "Fresh ingredients sourced locally where possible and transformed into quality dishes.",
+  },
+  {
+    title: "Outdoor Cooking",
+    subtitle: "Culinary showmanship",
+    text: "Interactive cooking experiences that allow guests to enjoy culinary showmanship.",
+  },
+  {
+    title: "Themed Events",
+    subtitle: "Competitions & nights",
+    text: "Special dining experiences, food competitions and organised events.",
+  },
+  {
+    title: "Private Functions",
+    subtitle: "Celebrations & corporate",
+    text: "A welcoming venue for celebrations, social gatherings and corporate functions.",
+  },
+];
+
+export const missionPillars = [
+  {
+    pillar: "Quality",
+    title: "Quality Food",
+    text: "Preparing meals using fresh ingredients and maintaining consistent food standards.",
+  },
+  {
+    pillar: "Hospitality",
+    title: "Exceptional Service",
+    text: "Creating welcoming experiences through professional and attentive hospitality.",
+  },
+  {
+    pillar: "Creativity",
+    title: "Interactive Experiences",
+    text: "Providing outdoor cooking activities and engaging dining experiences.",
+  },
+  {
+    pillar: "Experiences",
+    title: "Memorable Events",
+    text: "Organising themed dining experiences, food competitions and private functions.",
   },
 ];
 
 export const coreValues = [
-  ["Guest experience", "Make every visit welcoming, comfortable and memorable."],
-  ["Creativity", "Keep menus and experiences fresh, expressive and seasonal."],
-  ["Teamwork", "Work across the kitchen and service team with shared purpose."],
-  ["Sustainability", "Value local sourcing, careful portions and less waste."],
-  ["Integrity", "Act responsibly and communicate with honesty."],
-  ["Our promise", "Good food, thoughtful service and time well spent outdoors."],
+  ["Guest Experience", "Putting customers at the centre of our services."],
+  ["Creativity", "Developing unique food and dining experiences."],
+  ["Teamwork", "Working together to achieve business goals."],
+  ["Sustainability", "Encouraging responsible business practices."],
+  ["Integrity", "Maintaining honesty and professionalism."],
 ];
 
 export const targetGuests = [
@@ -57,4 +111,33 @@ export const servicePeriods = [
   "Afternoon dining",
   "Dinner",
   "Special events",
+];
+
+export const strategicObjectives = [
+  [
+    "01",
+    "Establish a successful restaurant",
+    "Provide high-quality food and excellent customer service.",
+  ],
+  [
+    "02",
+    "Grow through experiences",
+    "Build business through outdoor events, food competitions and corporate partnerships.",
+  ],
+];
+
+export const supportingObjectives = [
+  ["Quality assurance", "Maintain high standards in food preparation and presentation."],
+  ["Customer satisfaction", "Deliver attentive service and memorable experiences."],
+  ["Market growth", "Attract new guests and develop useful partnerships."],
+  ["Brand recognition", "Establish a clear and recognisable restaurant identity."],
+  ["Sustainability", "Encourage responsible sourcing and waste management."],
+  ["Operational excellence", "Build effective management, communication and teamwork."],
+];
+
+export const managementPrinciples = [
+  "Teamwork and collaboration",
+  "Customer-focused management",
+  "Creativity and innovation",
+  "Continuous improvement",
 ];

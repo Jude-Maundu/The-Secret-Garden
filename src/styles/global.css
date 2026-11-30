@@ -4,4 +4,4 @@ body { margin: 0; color: var(--text); background: #faf9f2; font-family: var(--sa
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 button, a { -webkit-tap-highlight-color: transparent; }
-main { overflow: hidden; }
+main { overflow-x: clip; }

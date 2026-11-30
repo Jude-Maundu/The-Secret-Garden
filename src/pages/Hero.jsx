@@ -1,11 +1,15 @@
 import { motion } from "framer-motion";
 import { ArrowDown, Sprout } from "lucide-react";
+import PresenterAvatar from "../components/PresenterAvatar";
+import { team } from "../data/teamData";
 
 export default function Hero() {
+  const vanessa = team[0];
+
   const exploreProposal = (event) => {
     event.preventDefault();
-    window.history.replaceState(null, "", "#concept");
-    document.querySelector("#concept")?.scrollIntoView({ behavior: "smooth" });
+    window.history.replaceState(null, "", "#general-management");
+    document.querySelector("#general-management")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -20,7 +24,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.15 }}
         >
-          RESTAURANT BUSINESS PROPOSAL <span>·</span> KAREN, NAIROBI
+          PROPOSED LOCATION <span>·</span> KAREN, NAIROBI, KENYA
         </motion.p>
 
         <motion.div
@@ -52,18 +56,28 @@ export default function Hero() {
         </motion.p>
 
         <motion.p
+          className="hero-subtagline"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65, delay: 0.62 }}
+        >
+          A Garden Dining &amp; Event Experience
+        </motion.p>
+
+        <motion.p
           className="hero-description"
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.7 }}
         >
-          A proposed garden restaurant bringing together quality food, a
-          relaxing outdoor setting, interactive cooking and memorable events.
+          Welcome to The Secret Garden, where exceptional food, nature and
+          hospitality come together to create memorable dining experiences built
+          around fresh ingredients, outdoor dining and interactive cooking.
         </motion.p>
 
         <motion.a
           className="hero-cta"
-          href="#concept"
+          href="#general-management"
           onClick={exploreProposal}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -71,23 +85,58 @@ export default function Hero() {
           whileHover={{ y: -3, backgroundColor: "rgba(255,255,255,.16)" }}
           whileTap={{ scale: 0.98 }}
         >
-          Explore Our Proposal <ArrowDown size={16} />
+          Begin Presentation{" "}
+          <motion.span
+            style={{ display: "inline-flex" }}
+            animate={{ y: [0, 4, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+          >
+            <ArrowDown size={16} />
+          </motion.span>
         </motion.a>
 
-        <div className="hero-note hero-note-left">
+        <motion.div
+          className="hero-presenter"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65, delay: 0.95, ease: [0.22, 1, 0.36, 1] }}
+        >
+          <PresenterAvatar
+            name={vanessa.name}
+            photo={vanessa.photo}
+            className="hero-presenter-photo"
+          />
+          <span className="hero-presenter-copy">
+            <span>Business Proposal · Presented by</span>
+            <strong>{vanessa.name}</strong>
+            <small>{vanessa.role}</small>
+          </span>
+        </motion.div>
+
+        <motion.div
+          className="hero-note hero-note-left"
+          initial={{ opacity: 0, x: -16 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.65, delay: 0.85, ease: [0.22, 1, 0.36, 1] }}
+        >
           <span>01 / THE SETTING</span>
           <strong>A quieter kind<br />of dining.</strong>
-        </div>
-        <div className="hero-note hero-note-right">
+        </motion.div>
+        <motion.div
+          className="hero-note hero-note-right"
+          initial={{ opacity: 0, x: 16 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.65, delay: 0.95, ease: [0.22, 1, 0.36, 1] }}
+        >
           <span>02 / THE EXPERIENCE</span>
           <strong>Fresh · Local<br />Memorable</strong>
-        </div>
+        </motion.div>
       </div>
 
       <div className="hero-bottom-line">
         <span>GARDEN-TO-TABLE DINING</span>
         <span>QUALITY · NATURE · HOSPITALITY</span>
-        <span>NAIROBI, KENYA</span>
+        <span>KAREN, NAIROBI</span>
       </div>
     </section>
   );

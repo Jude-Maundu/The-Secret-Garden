@@ -1,8 +1,13 @@
 import { motion } from "framer-motion";
 import SectionHeading from "../components/SectionHeading";
 import ScrollReveal from "../components/ScrollReveal";
-import { menuCategories, serviceStyles } from "../data/menuData";
+import { pricedMenu, serviceStyles } from "../data/menuData";
 import { servicePeriods } from "../data/restaurantData";
+
+function formatPrice(price) {
+  const formatted = typeof price === "number" ? price.toLocaleString("en-KE") : price;
+  return `KSh ${formatted}`;
+}
 
 export default function Menu() {
   return (
@@ -11,22 +16,46 @@ export default function Menu() {
         <SectionHeading
           eyebrow="Food & hospitality"
           title="Fresh from the garden, made for sharing."
-          intro="The farm-to-table idea is brought to life through seasonal ingredients, well-planned menus and outdoor culinary showmanship."
+          intro="The farm-to-table idea is brought to life through seasonal ingredients, well-planned menus and outdoor culinary showmanship. Suggested prices are in Kenyan shillings."
         />
-        <div className="menu-category-grid">
-          {menuCategories.map(([title, text], index) => (
-            <motion.article
-              className="menu-category"
-              key={title}
+        <p className="menu-price-note">
+          Suggested planning prices · Alcoholic beverage prices show glass/bottle,
+          bottle or 30 ml serving where applicable.
+        </p>
+        <div className="priced-menu">
+          {pricedMenu.map((category, index) => (
+            <motion.details
+              className="priced-menu-category"
+              key={category.title}
+              open={index === 0}
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.44, delay: index * 0.045, ease: [0.22, 1, 0.36, 1] }}
-              whileHover={{ y: -3 }}
             >
-              <span className="card-index">0{index + 1}</span>
-              <h3>{title}</h3><p>{text}</p>
-            </motion.article>
+              <summary>
+                <span className="card-index">0{index + 1}</span>
+                <span className="priced-menu-title">{category.title}</span>
+                <span className="priced-menu-count">
+                  {category.sections.reduce((total, section) => total + section.items.length, 0)} items
+                </span>
+              </summary>
+              <div className="priced-menu-sections">
+                {category.sections.map((section) => (
+                  <div className="priced-menu-subsection" key={section.title || category.title}>
+                    {section.title && <h4>{section.title}</h4>}
+                    <ul>
+                      {section.items.map(([name, price]) => (
+                        <li key={name}>
+                          <span>{name}</span>
+                          <strong>{formatPrice(price)}</strong>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </motion.details>
           ))}
         </div>
 
@@ -63,10 +92,6 @@ export default function Menu() {
             </motion.article>
           ))}
         </div>
-        <p className="proposal-note menu-pricing-note">
-          Menu prices are draft figures; recipe costing and supplier pricing
-          should be confirmed before launch.
-        </p>
         <ScrollReveal className="culinary-standards">
           <p className="section-eyebrow">Kitchen standards</p>
           <p>

@@ -23,6 +23,7 @@
   .mission-pillars-grid { grid-template-columns: repeat(2, 1fr); }
   .growth-grid { grid-template-columns: repeat(2, 1fr); }
   .capacity-panel { grid-template-columns: 1fr; }
+  .marketing-journey-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 680px) {
@@ -71,7 +72,6 @@
   .vision-mission-grid,
   .values-grid,
   .guest-grid,
-  .menu-category-grid,
   .service-style-grid,
   .financial-cards,
   .cost-tables,
@@ -99,7 +99,17 @@
   .capacity-list div { min-height: 68px; }
   .capacity-list strong { font-size: 24px; }
   .operations-details { grid-template-columns: 1fr; }
-  .menu-category { min-height: auto; }
+  .priced-menu-subsection ul { grid-template-columns: 1fr; }
+  .priced-menu-category summary { padding: 10px 11px; gap: 8px; }
+  .priced-menu-title { font-size: 16px; }
+  .priced-menu-count { font-size: 10px; }
+  .priced-menu-sections { padding: 0 11px 11px; }
+  .priced-menu-subsection li { font-size: 13px; }
+  .marketing-card-grid,
+  .marketing-actions ul,
+  .marketing-journey-grid { grid-template-columns: 1fr; }
+  .marketing-chapter + .marketing-chapter { margin-top: 24px; padding-top: 18px; }
+  .marketing-detail-card { min-height: 0; }
   .growth-grid { grid-template-columns: repeat(2, 1fr); }
   .growth-card { min-height: 120px; }
   .team-responsibilities { grid-template-columns: 1fr; }

@@ -84,20 +84,29 @@ export default function Footer() {
 
           <div className="site-footer-socials">
             <h3>Socials</h3>
-            <p className="socials-note">Add your official social links here:</p>
-            <div className="social-slots" aria-label="Social media slots">
-              <span className="social-slot">
+            <div className="social-slots" aria-label="Social media links">
+              <a
+                className="social-slot"
+                href="https://www.instagram.com/the_.secret._.garden"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Instagram: @the_.secret._.garden"
+              >
                 <SocialIcon path={<><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></>} />
                 <span>Instagram</span>
-              </span>
-              <span className="social-slot">
-                <SocialIcon path={<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />} />
-                <span>Facebook</span>
-              </span>
-              <span className="social-slot">
+                {/* <strong>@the_.secret._.garden</strong> */}
+              </a>
+              <a
+                className="social-slot"
+                href="https://www.tiktok.com/@the.secret._garden"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="TikTok: @the.secret._garden"
+              >
                 <SocialIcon path={<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />} />
                 <span>TikTok</span>
-              </span>
+                {/* <strong>@the.secret._garden</strong> */}
+              </a>
             </div>
           </div>
         </div>

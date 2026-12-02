@@ -1,11 +1,7 @@
 import { motion } from "framer-motion";
 import { Sprout } from "lucide-react";
-import PresenterAvatar from "../components/PresenterAvatar";
-import { team } from "../data/teamData";
 
 export default function Hero() {
-  const vanessa = team[0];
-
   return (
     <section className="hero-section" id="top" aria-labelledby="hero-title">
       <div className="hero-image" />
@@ -70,20 +66,15 @@ export default function Hero() {
         </motion.p>
 
         <motion.div
-          className="hero-presenter"
+          className="hero-presenter-copy-only"
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.95, ease: [0.22, 1, 0.36, 1] }}
         >
-          <PresenterAvatar
-            name={vanessa.name}
-            photo={vanessa.photo}
-            className="hero-presenter-photo"
-          />
           <span className="hero-presenter-copy">
             <span>Business Proposal · Presented by</span>
-            <strong>{vanessa.name}</strong>
-            <small>{vanessa.role}</small>
+            <strong>Vanessa Wanjiku</strong>
+            <small>Food &amp; Beverage Manager / General Manager</small>
           </span>
         </motion.div>
 

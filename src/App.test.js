@@ -15,6 +15,21 @@ test('renders the restaurant proposal with all five presenter sections', () => {
   expect(screen.getByText(/KSh 1.2M/)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /A Taste of Nature. An Experience to Remember/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /Socials/i })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Instagram: @the_.secret._.garden' })).toHaveAttribute(
+    'href',
+    'https://www.instagram.com/the_.secret._.garden',
+  );
+  expect(screen.getByRole('link', { name: 'TikTok: @the.secret._garden' })).toHaveAttribute(
+    'href',
+    'https://www.tiktok.com/@the.secret._garden',
+  );
+  expect(container.querySelector('.hero-presenter-photo')).not.toBeInTheDocument();
+  expect(container.querySelector('.hero-presenter-copy strong')).toHaveTextContent('Vanessa Wanjiku');
+  expect(container.querySelectorAll('.priced-menu-category')).toHaveLength(10);
+  expect(screen.getByText('Garden Herb Spring Rolls')).toBeInTheDocument();
+  expect(container.querySelector('.priced-menu-category')).toHaveTextContent('KSh 650');
+  expect(screen.queryByText(/menu prices are draft figures/i)).not.toBeInTheDocument();
+  expect(screen.queryByText(/thank you|welcome your questions/i)).not.toBeInTheDocument();
 });
 
 test('opens a management profile to show responsibilities', () => {
@@ -23,4 +38,26 @@ test('opens a management profile to show responsibilities', () => {
   fireEvent.click(profileButton);
   expect(profileButton).toHaveAttribute('aria-expanded', 'true');
   expect(screen.getByText(/Staff management and supervision/i)).toBeInTheDocument();
+});
+
+test('shows corporate and private event booking duties for Balqeesa', () => {
+  render(<App />);
+  const profileButton = screen.getByRole('button', { name: /Balqeesa Rashid/i });
+  fireEvent.click(profileButton);
+  expect(screen.getByText(/Coordinate advance bookings for corporate events and private functions/i)).toBeInTheDocument();
+});
+
+test('renders Ida’s detailed text-only marketing presentation', () => {
+  const { container } = render(<App />);
+  const marketing = container.querySelector('#marketing-presentation .marketing-section');
+  expect(marketing).toBeInTheDocument();
+  expect(marketing.querySelectorAll('img')).toHaveLength(0);
+  expect(screen.getByText(/03 · Marketing objectives/i)).toBeInTheDocument();
+  expect(screen.getByText(/04 · Our target market/i)).toBeInTheDocument();
+  expect(screen.getByText(/05 · Our marketing mix — the 4Ps/i)).toBeInTheDocument();
+  expect(screen.getByText(/06 · Digital marketing & promotions/i)).toBeInTheDocument();
+  expect(screen.getByText(/07 · The guest experience journey/i)).toBeInTheDocument();
+  expect(screen.getByText(/Google & listings/i)).toBeInTheDocument();
+  expect(screen.getByText(/Corporate clients/i)).toBeInTheDocument();
+  expect(screen.getByText(/Review reach, engagement, menu visits, booking and event enquiries/i)).toBeInTheDocument();
 });

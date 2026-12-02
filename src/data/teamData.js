@@ -55,7 +55,10 @@ export const team = [
     responsibilities: [
       "Daily restaurant operations.",
       "Staff duties and supervision.",
-      "Guest reservations and seating.",
+      "Manage reservations and seating for everyday dining.",
+      "Coordinate advance bookings for corporate events and private functions.",
+      "Confirm guest numbers, event requirements, seating plans and setup details.",
+      "Communicate booking changes and special requests to the kitchen and service teams.",
       "Customer service.",
       "Table setup and cleanliness.",
       "Coordination with the kitchen.",
@@ -121,9 +124,17 @@ export const team = [
     presentationTime: "4 MIN",
     photo: "/images/team/Marketing%20manager.jpeg",
     highlights: [
-      "Local discovery & brand storytelling",
-      "Corporate & Karen partnerships",
-      "Themed events & guest loyalty",
+      "Marketing objectives & target audiences",
+      "The 4Ps and digital campaign plan",
+      "Guest journey & performance measures",
+    ],
+    chapters: [
+      { label: "Marketing Approach", id: "marketing-approach" },
+      { label: "Marketing Objectives", id: "marketing-objectives" },
+      { label: "Target Market", id: "target-market" },
+      { label: "Marketing Mix", id: "marketing-mix" },
+      { label: "Digital Marketing", id: "digital-marketing" },
+      { label: "Guest Journey", id: "guest-experience-journey" },
     ],
     summary:
       "Drives marketing strategy, brand awareness, social-media presence, partnerships and guest retention.",

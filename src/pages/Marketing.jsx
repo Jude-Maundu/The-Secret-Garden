@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import SectionHeading from "../components/SectionHeading";
-import ScrollReveal from "../components/ScrollReveal";
 
 const objectives = [
   ["Build brand awareness", "Make The Secret Garden recognisable as a welcoming garden restaurant centred on fresh food, outdoor dining and interactive cooking."],
@@ -164,15 +163,6 @@ export default function Marketing() {
               </motion.article>
             ))}
           </div>
-          <ScrollReveal className="guest-feedback-band" delay={0.08}>
-            <span>MEASURE & IMPROVE</span>
-            <p>
-              Review reach, engagement, menu visits, booking and event enquiries,
-              attendance, repeat visits and guest feedback. Use the results to
-              improve future campaigns while coordinating offers with the
-              restaurant's capacity and service standards.
-            </p>
-          </ScrollReveal>
         </div>
       </div>
     </section>

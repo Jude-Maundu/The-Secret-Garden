@@ -71,11 +71,6 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.95, ease: [0.22, 1, 0.36, 1] }}
         >
-          <span className="hero-presenter-copy">
-            <span>Business Proposal · Presented by</span>
-            <strong>Vanessa Wanjiku</strong>
-            <small>Food &amp; Beverage Manager / General Manager</small>
-          </span>
         </motion.div>
 
         <motion.div

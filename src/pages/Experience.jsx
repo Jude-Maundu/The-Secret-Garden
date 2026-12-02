@@ -75,6 +75,68 @@ export default function Experience() {
             </div>
           </div>
         </ScrollReveal>
+        <section className="booking-panel" aria-labelledby="booking-heading">
+          <div className="booking-panel-heading">
+            <p className="section-eyebrow">Reservations & private events</p>
+            <h2 id="booking-heading">Plan your gathering with us.</h2>
+            <p>
+              Start a booking enquiry by messaging us on Instagram or TikTok,
+              or speak to the team in person. Include your preferred date,
+              time, occasion, guest count and any special requests. The team
+              will check availability and confirm the details with you.
+            </p>
+            <div className="booking-contact-links" aria-label="Start a booking enquiry">
+              <a
+                href="https://www.instagram.com/the_.secret._.garden"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Message us on Instagram
+              </a>
+              <a
+                href="https://www.tiktok.com/@the.secret._garden"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Message us on TikTok
+              </a>
+            </div>
+          </div>
+          <div className="booking-steps" aria-label="How to make a booking">
+            {[
+              ["01", "Send an enquiry", "Share your preferred date, time and the best way to reach you."],
+              ["02", "Tell us about the occasion", "Choose a booking type and let us know your expected guest count and any special requests."],
+              ["03", "Plan the details", "For events, discuss the seating area, menu or service style, setup needs and timing with the team."],
+              ["04", "Receive confirmation", "The team confirms availability and any agreed deposit or booking conditions before your reservation is final."],
+            ].map(([number, title, copy]) => (
+              <article key={number}>
+                <span>{number}</span>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{copy}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="booking-occasions">
+            <h3>What can you book?</h3>
+            <ul>
+              {[
+                "Corporate meetings & team lunches",
+                "Team-building days",
+                "Birthdays & milestone celebrations",
+                "Anniversaries & romantic dinners",
+                "Weddings, engagements & receptions",
+                "Baby showers & bridal showers",
+                "Graduations & family reunions",
+                "Private dining & family gatherings",
+                "Product launches & business events",
+                "Themed dinners & food competitions",
+                "Seasonal parties & holiday celebrations",
+              ].map((occasion) => <li key={occasion}>{occasion}</li>)}
+            </ul>
+          </div>
+        </section>
         <div className="operations-details">
           {[
             [

@@ -11,6 +11,18 @@ test('renders the restaurant proposal with all five presenter sections', () => {
   expect(container.querySelectorAll('.presenter-time')).toHaveLength(0);
   expect(screen.queryByRole('link', { name: /Begin Presentation/i })).not.toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /200 places to gather/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Plan your gathering with us/i })).toBeInTheDocument();
+  expect(screen.getByText(/Corporate meetings & team lunches/i)).toBeInTheDocument();
+  expect(screen.getByText(/Birthdays & milestone celebrations/i)).toBeInTheDocument();
+  expect(screen.getByText(/The team confirms availability and any agreed deposit/i)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /Message us on Instagram/i })).toHaveAttribute(
+    'href',
+    'https://www.instagram.com/the_.secret._.garden',
+  );
+  expect(screen.getByRole('link', { name: /Message us on TikTok/i })).toHaveAttribute(
+    'href',
+    'https://www.tiktok.com/@the.secret._garden',
+  );
   expect(screen.getByRole('heading', { name: /Five people. One shared vision/i })).toBeInTheDocument();
   expect(screen.getByText(/KSh 1.2M/)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /A Taste of Nature. An Experience to Remember/i })).toBeInTheDocument();
@@ -24,7 +36,6 @@ test('renders the restaurant proposal with all five presenter sections', () => {
     'https://www.tiktok.com/@the.secret._garden',
   );
   expect(container.querySelector('.hero-presenter-photo')).not.toBeInTheDocument();
-  expect(container.querySelector('.hero-presenter-copy strong')).toHaveTextContent('Vanessa Wanjiku');
   expect(container.querySelectorAll('.priced-menu-category')).toHaveLength(10);
   expect(screen.getByText('Garden Herb Spring Rolls')).toBeInTheDocument();
   expect(container.querySelector('.priced-menu-category')).toHaveTextContent('KSh 650');
@@ -59,5 +70,6 @@ test('renders Ida’s detailed text-only marketing presentation', () => {
   expect(screen.getByText(/07 · The guest experience journey/i)).toBeInTheDocument();
   expect(screen.getByText(/Google & listings/i)).toBeInTheDocument();
   expect(screen.getByText(/Corporate clients/i)).toBeInTheDocument();
-  expect(screen.getByText(/Review reach, engagement, menu visits, booking and event enquiries/i)).toBeInTheDocument();
+  expect(screen.queryByText(/MEASURE & IMPROVE/i)).not.toBeInTheDocument();
+  expect(screen.queryByText(/Review reach, engagement, menu visits, booking and event enquiries/i)).not.toBeInTheDocument();
 });

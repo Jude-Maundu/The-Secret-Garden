@@ -21,8 +21,15 @@ export default function Navbar({ onNavigate }) {
     <header className="site-header">
       <div className="nav-inner">
         <button className="brand brand-button" type="button" onClick={() => onNavigate("top")} aria-label="Back to beginning">
-          <span className="brand-name">THE SECRET GARDEN</span>
-          <span className="brand-tagline">DINING &amp; EXPERIENCES</span>
+          <img
+            className="brand-logo"
+            src="/images/brand/secret-garden-logo-mark.png"
+            alt=""
+          />
+          <span className="brand-copy">
+            <span className="brand-name">THE SECRET GARDEN</span>
+            <span className="brand-tagline">DINING &amp; EXPERIENCES</span>
+          </span>
         </button>
         <nav className={`nav-links ${open ? "is-open" : ""}`} aria-label="Main navigation">
           {navigation.map(({ label, id }) => (

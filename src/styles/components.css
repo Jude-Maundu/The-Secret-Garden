@@ -18,6 +18,25 @@
   gap: 30px;
 }
 .brand { display: flex; flex-direction: column; line-height: 1; }
+.brand-button {
+  border: 0;
+  background: transparent;
+  padding: 5px 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+}
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1; }
 .brand-name { color: var(--white); font-family: var(--serif); font-size: 15px; letter-spacing: .08em; }
 .brand-tagline { margin-top: 5px; color: #d3bd8f; font-size: 7px; font-weight: 700; letter-spacing: .2em; }
 .nav-links { display: flex; align-items: center; gap: 5px; }

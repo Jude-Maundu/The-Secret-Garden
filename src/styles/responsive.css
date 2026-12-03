@@ -102,6 +102,9 @@
   .booking-panel { padding: 14px; }
   .booking-steps,
   .booking-occasions ul { grid-template-columns: 1fr; }
+  .booking-modal-backdrop { padding: 10px; }
+  .booking-modal { max-height: calc(100vh - 20px); padding: 20px 16px; }
+  .booking-form-grid { grid-template-columns: 1fr; }
   .operations-details { grid-template-columns: 1fr; }
   .priced-menu-subsection ul { grid-template-columns: 1fr; }
   .priced-menu-category summary { padding: 10px 11px; gap: 8px; }

@@ -90,7 +90,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Contact
+                  Contact - +254 708 748 966
                 </a>
               </li>
               <li>Location · Karen, Nairobi</li>

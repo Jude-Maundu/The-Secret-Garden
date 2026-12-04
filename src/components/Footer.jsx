@@ -1,9 +1,19 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Sprout } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 function SocialIcon({ path }) {
   return (
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
       {path}
     </svg>
   );
@@ -26,9 +36,11 @@ export default function Footer() {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       >
         <div className="site-footer-hero">
-          <Sprout className="site-footer-mark" aria-hidden="true" />
-          <p className="site-footer-brand">THE SECRET GARDEN</p>
-          <p className="site-footer-sub">WHERE NATURE MEETS FINE DINING</p>
+          <img
+            className="site-footer-mark"
+            src="/images/brand/secret-garden-logo-mark.png"
+            alt="The Secret Garden — Garden Restaurant"
+          />
           <h2>A Taste of Nature. An Experience to Remember.</h2>
           <p className="site-footer-lead">
             Discover thoughtfully prepared cuisine, beautiful surroundings and
@@ -52,17 +64,26 @@ export default function Footer() {
             <h3>Explore</h3>
             <ul>
               <li>
-                <a href="#concept" onClick={(event) => scrollToSection(event, "concept")}>
+                <a
+                  href="#concept"
+                  onClick={(event) => scrollToSection(event, "concept")}
+                >
                   Our Story
                 </a>
               </li>
               <li>
-                <a href="#menu" onClick={(event) => scrollToSection(event, "menu")}>
+                <a
+                  href="#menu"
+                  onClick={(event) => scrollToSection(event, "menu")}
+                >
                   Our Menu
                 </a>
               </li>
               <li>
-                <a href="#experience" onClick={(event) => scrollToSection(event, "experience")}>
+                <a
+                  href="#experience"
+                  onClick={(event) => scrollToSection(event, "experience")}
+                >
                   Our Experiences
                 </a>
               </li>
@@ -73,7 +94,11 @@ export default function Footer() {
             <h3>Connect With Us</h3>
             <ul>
               <li>
-                <a href="#team" onClick={(event) => scrollToSection(event, "team")}>
+                <a
+                  href="https://wa.me/254708748966"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   Contact
                 </a>
               </li>
@@ -92,7 +117,15 @@ export default function Footer() {
                 rel="noreferrer"
                 aria-label="Instagram: @the_.secret._.garden"
               >
-                <SocialIcon path={<><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></>} />
+                <SocialIcon
+                  path={
+                    <>
+                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                    </>
+                  }
+                />
                 <span>Instagram</span>
                 {/* <strong>@the_.secret._.garden</strong> */}
               </a>
@@ -103,7 +136,9 @@ export default function Footer() {
                 rel="noreferrer"
                 aria-label="TikTok: @the.secret._garden"
               >
-                <SocialIcon path={<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />} />
+                <SocialIcon
+                  path={<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />}
+                />
                 <span>TikTok</span>
                 {/* <strong>@the.secret._garden</strong> */}
               </a>

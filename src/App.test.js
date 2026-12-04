@@ -43,6 +43,55 @@ test('renders the restaurant proposal with all five presenter sections', () => {
   expect(screen.queryByText(/thank you|welcome your questions/i)).not.toBeInTheDocument();
 });
 
+test('makes service period pills reveal their matching booking photos', () => {
+  const { container } = render(<App />);
+  const servicePeriods = [
+    ['Breakfast', '/bookings/breakfast.png'],
+    ['Brunch', '/bookings/brunch.jpeg'],
+    ['Lunch', '/bookings/lunch.jpeg'],
+    ['Afternoon dining', '/bookings/afternoon%20dining.jpeg'],
+    ['Dinner', '/bookings/dinner.jpeg'],
+    ['Special events', '/bookings/special%20events.jpeg'],
+  ];
+
+  for (const [period, imagePath] of servicePeriods) {
+    const periodPill = screen.getByRole('button', { name: period });
+    fireEvent.click(periodPill);
+    expect(periodPill).toHaveAttribute('aria-expanded', 'true');
+    expect(screen.getByRole('img', { name: `${period} at The Secret Garden` })).toHaveAttribute(
+      'src',
+      imagePath,
+    );
+    expect(container.querySelector('.service-period-card')).toHaveTextContent('5:00 a.m. – 10:00 p.m.');
+    expect(container.querySelector('.service-period-menu-link')).toHaveAttribute('href', '#priced-menu');
+  }
+
+  const specialEventsPill = screen.getByRole('button', { name: 'Special events' });
+  fireEvent.click(specialEventsPill);
+  expect(specialEventsPill).toHaveAttribute('aria-expanded', 'false');
+  expect(screen.queryByRole('img', { name: 'Special events at The Secret Garden' })).not.toBeInTheDocument();
+});
+
+test('provides working section links on every presenter profile', () => {
+  const { container } = render(<App />);
+  const presenterSections = container.querySelectorAll('.presenter-section');
+  const orgChartLinks = container.querySelectorAll('.org-card-link');
+
+  expect(presenterSections).toHaveLength(5);
+  expect(orgChartLinks).toHaveLength(5);
+  orgChartLinks.forEach((link) => {
+    expect(container.querySelector(link.getAttribute('href'))).toBeInTheDocument();
+  });
+  presenterSections.forEach((section) => {
+    const navigation = section.querySelector('.presenter-chapters');
+    expect(navigation).toBeInTheDocument();
+    expect(navigation.querySelectorAll('a').length).toBeGreaterThan(0);
+    navigation.querySelectorAll('a').forEach((link) => {
+      expect(container.querySelector(link.getAttribute('href'))).toBeInTheDocument();
+    });
+  });
+});
+
 test('opens a management profile to show responsibilities', () => {
   render(<App />);
   const profileButton = screen.getByRole('button', { name: /Vanessa Wanjiku/i });

@@ -55,7 +55,7 @@ export default function Experience() {
           ))}
         </div>
 
-        <div className="journey-heading">
+        <div className="journey-heading" id="guest-journey">
           <p className="section-eyebrow">The guest journey</p>
           <h2>From first welcome to lasting memory.</h2>
         </div>
@@ -108,7 +108,7 @@ export default function Experience() {
             </div>
           </div>
         </ScrollReveal>
-        <section className="booking-panel" aria-labelledby="booking-heading">
+        <section className="booking-panel" id="booking-panel" aria-labelledby="booking-heading">
           <div className="booking-panel-heading">
             <p className="section-eyebrow">Reservations & private events</p>
             <h2 id="booking-heading">Plan your gathering with us.</h2>

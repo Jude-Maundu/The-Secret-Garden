@@ -58,6 +58,7 @@ export default function PresenterSection({
                 <a
                   key={chapter.id}
                   href={`#${chapter.id}`}
+                  aria-label={`${chapter.label} in ${presenter.name}'s presentation`}
                   onClick={(event) => jumpTo(event, chapter.id)}
                 >
                   <span>0{idx + 1}</span>

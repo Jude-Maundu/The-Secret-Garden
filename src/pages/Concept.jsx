@@ -275,8 +275,10 @@ export default function Concept() {
             </div>
             <ScrollReveal className="organisation-chart" direction="left">
               <div aria-label="Proposed management structure">
-                <motion.div
-                  className="org-card org-general"
+                <motion.a
+                  className="org-card org-card-link org-general"
+                  href={`#${generalManager.presentationId}`}
+                  aria-label={`View ${generalManager.name}'s presentation`}
                   whileHover={{ y: -2 }}
                   transition={{ duration: 0.2 }}
                 >
@@ -287,13 +289,15 @@ export default function Concept() {
                   />
                   <span>GENERAL MANAGER</span>
                   <strong>{generalManager.name}</strong>
-                </motion.div>
+                </motion.a>
                 <div className="org-connector" aria-hidden="true" />
                 <div className="org-branch-bar" aria-hidden="true" />
                 <div className="org-team">
                   {departmentManagers.map((person, index) => (
-                    <motion.div
-                      className="org-card"
+                    <motion.a
+                      className="org-card org-card-link"
+                      href={`#${person.presentationId}`}
+                      aria-label={`View ${person.name}'s presentation`}
                       key={person.name}
                       initial={{ opacity: 0, y: 10 }}
                       whileInView={{ opacity: 1, y: 0 }}
@@ -308,7 +312,7 @@ export default function Concept() {
                       />
                       <span>{(person.shortRole || person.role).toUpperCase()}</span>
                       <strong>{person.name}</strong>
-                    </motion.div>
+                    </motion.a>
                   ))}
                 </div>
                 <p className="org-caption">

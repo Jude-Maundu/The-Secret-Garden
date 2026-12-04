@@ -42,7 +42,7 @@ export default function Finance() {
           title="A clear first look at feasibility."
           intro="The figures below are estimates from the working proposal. They should be checked against supplier quotes, actual demand and final operating costs."
         />
-        <div className="financial-cards">
+        <div className="financial-cards" id="financial-overview">
           {financialHighlights.map(([number, label, text], index) => (
             <StatCard
               key={label}
@@ -54,7 +54,7 @@ export default function Finance() {
           ))}
         </div>
 
-        <div className="cost-tables">
+        <div className="cost-tables" id="capital-costs">
           <ScrollReveal>
             <CostTable title="Start-up capital (CAPEX)" rows={capitalCosts} totalLabel="Estimated start-up capital" />
           </ScrollReveal>
@@ -63,7 +63,7 @@ export default function Finance() {
           </ScrollReveal>
         </div>
 
-        <div className="finance-bottom-grid">
+        <div className="finance-bottom-grid" id="finance-projections">
           <ScrollReveal className="revenue-card">
             <h3>Projected monthly sales mix</h3>
             {revenueMix.map(([label, value]) => (
@@ -88,7 +88,7 @@ export default function Finance() {
           research, location assessment, supplier quotations and complete
           financial forecasts before implementation.
         </p>
-        <div className="compliance-note">
+        <div className="compliance-note" id="opening-readiness">
           <p className="section-eyebrow">Readiness before opening</p>
           <p>
             Plan for business registration, Nairobi County permits, food hygiene

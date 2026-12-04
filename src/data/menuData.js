@@ -203,19 +203,19 @@ export const pricedMenu = [
       {
         title: "Wine · per glass / bottle",
         items: [
-          ["Cabernet Sauvignon", "700 / 3,500"],
-          ["Merlot", "700 / 3,500"],
-          ["Pinot Noir", "850 / 4,200"],
-          ["Chardonnay", "700 / 3,500"],
-          ["Sauvignon Blanc", "750 / 3,800"],
-          ["Riesling", "750 / 3,800"],
-          ["Rosé Wine", "700 / 3,500"],
-          ["Champagne", "1,800 / 12,000"],
-          ["Prosecco", "950 / 5,000"],
-          ["Cava", "850 / 4,500"],
-          ["Port", "700 / 4,500"],
-          ["Sherry", "650 / 4,000"],
-          ["Madeira", "750 / 5,000"],
+          ["Cabernet Sauvignon", "3,500"],
+          ["Merlot", "3,500"],
+          ["Pinot Noir", "4,200"],
+          ["Chardonnay", "3,500"],
+          ["Sauvignon Blanc", "3,800"],
+          ["Riesling", "3,800"],
+          ["Rosé Wine", "3,500"],
+          ["Champagne", "12,000"],
+          ["Prosecco", " 5,000"],
+          ["Cava", "4,500"],
+          ["Port", "4,500"],
+          ["Sherry", "4,000"],
+          ["Madeira", "5,000"],
         ],
       },
       {
@@ -271,3 +271,42 @@ export const serviceStyles = [
   ["Live outdoor cooking", "Interactive culinary showmanship with fresh ingredients."],
   ["Events & functions", "Buffet or tailored service for private and corporate events."],
 ];
+
+export const servicePeriodDetails = {
+  Breakfast: {
+    image: "/bookings/breakfast.png",
+    description:
+      "A relaxed garden start with fresh juices and hot drinks from the proposed menu.",
+    highlights: ["Fresh juices", "Black Tea", "Cappuccino"],
+  },
+  Brunch: {
+    image: "/bookings/brunch.jpeg",
+    description:
+      "Enjoy garden dining with a selection of starters, salads and drinks from the proposed menu.",
+    highlights: ["Garden Herb Spring Rolls", "Avocado & Tomato Garden Salad", "Mimosa"],
+  },
+  Lunch: {
+    image: "/bookings/lunch.jpeg",
+    description:
+      "Choose from proposed soups, salads and main courses in the garden setting.",
+    highlights: ["Garden Soup of the Day", "Chicken & Avocado Salad", "Grilled Fish Fillet"],
+  },
+  "Afternoon dining": {
+    image: "/bookings/afternoon%20dining.jpeg",
+    description:
+      "Take a pause with coffee, tea, fresh juice or a dessert from the proposed menu.",
+    highlights: ["Fresh Fruit Tart", "Latte", "Mixed Berry Smoothie"],
+  },
+  Dinner: {
+    image: "/bookings/dinner.jpeg",
+    description:
+      "Settle in for table service with proposed mains, sides and desserts to choose from.",
+    highlights: ["Beef Tenderloin Steak", "Seasonal Vegetables", "Classic Cheesecake"],
+  },
+  "Special events": {
+    image: "/bookings/special%20events.jpeg",
+    description:
+      "The garden welcomes private and corporate functions, themed experiences and live outdoor cooking.",
+    highlights: ["Private & corporate functions", "Buffet or tailored service", "Live outdoor cooking"],
+  },
+};

@@ -89,6 +89,9 @@ export default function TeamCard({ person, index }) {
                 </motion.li>
               ))}
             </ul>
+            <a className="team-card-presentation-link" href={`#${person.presentationId}`}>
+              View presentation
+            </a>
           </motion.div>
         )}
       </AnimatePresence>

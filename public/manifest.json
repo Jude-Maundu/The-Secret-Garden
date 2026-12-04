@@ -3,17 +3,17 @@
   "name": "The Secret Garden",
   "icons": [
     {
-      "src": "favicon-64.png?v=20261203",
+      "src": "favicon-64.png?v=20261204",
       "sizes": "64x64",
       "type": "image/png"
     },
     {
-      "src": "logo192.png",
+      "src": "logo192.png?v=20261204",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "logo512.png",
+      "src": "logo512.png?v=20261204",
       "sizes": "512x512",
       "type": "image/png"
     }

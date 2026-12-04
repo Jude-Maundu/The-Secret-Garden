@@ -64,26 +64,17 @@ export default function Footer() {
             <h3>Explore</h3>
             <ul>
               <li>
-                <a
-                  href="#concept"
-                  onClick={(event) => scrollToSection(event, "concept")}
-                >
+                <a href="#concept" onClick={(event) => scrollToSection(event, "concept")}>
                   Our Story
                 </a>
               </li>
               <li>
-                <a
-                  href="#menu"
-                  onClick={(event) => scrollToSection(event, "menu")}
-                >
+                <a href="#menu" onClick={(event) => scrollToSection(event, "menu")}>
                   Our Menu
                 </a>
               </li>
               <li>
-                <a
-                  href="#experience"
-                  onClick={(event) => scrollToSection(event, "experience")}
-                >
+                <a href="#experience" onClick={(event) => scrollToSection(event, "experience")}>
                   Our Experiences
                 </a>
               </li>
@@ -115,7 +106,7 @@ export default function Footer() {
                 href="https://www.instagram.com/the_.secret._.garden"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Instagram: @the_.secret._.garden"
+                aria-label="Instagram"
               >
                 <SocialIcon
                   path={
@@ -127,20 +118,38 @@ export default function Footer() {
                   }
                 />
                 <span>Instagram</span>
-                {/* <strong>@the_.secret._.garden</strong> */}
               </a>
+
               <a
                 className="social-slot"
                 href="https://www.tiktok.com/@the.secret._garden"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="TikTok: @the.secret._garden"
+                aria-label="TikTok"
               >
                 <SocialIcon
                   path={<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />}
                 />
                 <span>TikTok</span>
-                {/* <strong>@the.secret._garden</strong> */}
+              </a>
+
+              <a
+                className="social-slot"
+                href="https://wa.me/254708748966"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <SocialIcon
+                  path={
+                    <>
+                      <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-5.4A8.4 8.4 0 1 1 21 11.5z" />
+                      <path d="M8.5 9.5c.5 2.5 2.5 4.5 5 5" />
+                      <path d="M13 14.5l1.5-1 2 1" />
+                    </>
+                  }
+                />
+                <span>WhatsApp</span>
               </a>
             </div>
           </div>
